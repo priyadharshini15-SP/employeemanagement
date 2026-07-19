@@ -18,7 +18,7 @@ pipeline {
 
             steps {
 
-                bat 'python employee.py'
+                bat '"C:\\Users\\ELCOT\\AppData\\Local\\Python\\bin\\python.exe" employee.py'
 
             }
 
@@ -28,7 +28,7 @@ pipeline {
 
             steps {
 
-                bat 'python -m unittest test_employee.py'
+                bat '"C:\\Users\\ELCOT\\AppData\\Local\\Python\\bin\\python.exe" -m unittest test_employee.py'
 
             }
 
